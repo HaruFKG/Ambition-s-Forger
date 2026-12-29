@@ -6,6 +6,7 @@
     <title>Ambition's Forger (ALPHA)</title>
     <script src="jquery-3.7.1.min.js" defer></script>
     <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="começo">
@@ -35,15 +36,29 @@
         <button id="CrPers"> Criar Personagem </button>
     </div>
 
-    <div id="PersonagemC" style="display: none;">
-        Bem-Vindo, aventureiro! <br> <br> 
-        Aqui é o local onde você poderá escolher seus <br> 
-        bônus de nascimento, o Templo do Deus das Conquistas. <br>
-        Esse bônus se resume a várias caracteristicas e talentos <br> 
-        com o qual você pode nascer e facilitar seu crescimento <br> 
-        em certas areas, quanto mais conquistas você tiver <br> 
-        em vida, mais talentos você podera obter na sua <br> 
-        próxima reencarnação.
+    <div id="Save" style="display: none;">
+        <h2>Selecionar personagem</h2>
+
+        <input type="file" id="ArquivoSave" accept=".json">
+
+        <button id="ImportSave">Carregar Save</button>
     </div>
+
+
+    <div id="PersonagemC" style="display: none;">
+        <h2>Bem-Vindo, aventureiro!</h2>
+
+        <p>Aqui é o local onde você poderá escolher seus
+            bônus de nascimento, o Templo do Deus das Conquistas.</p>
+
+        <p>Esse bônus se resume a várias caracteristicas e talentos
+            com o qual você pode nascer e facilitar seu crescimento
+            em certas areas, quanto mais conquistas você tiver
+            em vida, mais talentos você podera obter na sua
+            próxima reencarnação.
+        </p>
+    </div>
+
+
 </body>
 </html>
